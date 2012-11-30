@@ -1,4 +1,4 @@
-**> OpenMCU.ru succesfully builds under most linux distributions (x86 or x86_64 architecture) and freebsd (only x86).**
+> ** OpenMCU.ru succesfully builds under most linux distributions (x86 or x86_64 architecture) and freebsd (only x86).**
 
 1) preparing:
 - get source code of ffmpeg 0.10.2 and latest x264;
