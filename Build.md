@@ -4,7 +4,7 @@
 - get source code of ffmpeg 0.10.2 and latest x264;
 - get ptlib и h323plus from this repositories;
 - unpack them all into the /root directory;
-- check dependencies - you will need: yasm, binutils, bison, mpfr, flex, libswresample, sofa-sip 1.12 (already installed in many distributions, e.g. in Slackware 13.37);
+- check dependencies - you will need: yasm, binutils, bison, mpfr, flex, sofa-sip 1.12 (already installed in many distributions, e.g. in Slackware 13.37);
 - you must have no ptlib, openh323, h323plus present in system to avoid version conflicts, so check and remove them before continue;
 
 2) patching, extracting codecs:
