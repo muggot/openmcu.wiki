@@ -1,7 +1,7 @@
 > OpenMCU.ru succesfully builds under most linux distributions (x86 or x86_64 architecture) and freebsd (only x86).
 
 1) preparing:
-- get source code of ffmpeg 0.10.2 and latest x264;
+- get source code of ffmpeg 0.10.2 or 0.10.3 (in other version - not work!) and latest x264;
 - get ptlib и h323plus from this repositories;
 - unpack them all into the /root directory;
 - check dependencies - you will need: yasm, binutils, bison, mpfr, flex, sofa-sip 1.12 (already installed in many distributions, e.g. in Slackware 13.37);
