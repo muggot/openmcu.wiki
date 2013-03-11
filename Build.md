@@ -66,8 +66,8 @@ copy resulting .so files into /usr/local/lib64*/ptlib/codecs/audio directory;
 
 If building of these components there are any errors, try setting environment variables:
 
-`# export PTLIBDIR=/root/ptlib
-# export OPENH323DIR=/root/h323plus`
+`# export PTLIBDIR=/root/ptlib`
+`# export OPENH323DIR=/root/h323plus`
 
 or check patches in Makefile: **STDCCFLAGS**
 
