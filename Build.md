@@ -19,8 +19,9 @@
 
 4) building ptlib: in ptlib directory:
 `./configure --enable-shared && make opt && make install`
-Note: some time conflikt with ssl and odbc library. Use  
+Note: some time, conflikt with ssl and odbc library. Use  
 `./configure --enable-shared --disable-openssl --disable-odbc && make clean && make opt && make install`
+
 5) building ffmpeg: in ffmpeg directory:
 `./configure --enable-shared && make && make install`
 
