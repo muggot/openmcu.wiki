@@ -30,8 +30,12 @@ If  vedeodev.h not found - create symlynk `ln -s /usr/include/linux/videodev2.h 
 6) building h323plus: in h323plus directory:
 `./configure --enable-shared && make opt && make install`
 
+7) building sofia-sip library:
+wget http://downloads.sourceforge.net/project/sofia-sip/sofia-sip/1.12.11/sofia-sip-1.12.11.tar.gz 
+extract archive.
+`./configure && make && make install` 
 
-7) building video codecs:
+8) building video codecs:
 - in H.264_123 directory:
 `make`
 
@@ -41,7 +45,7 @@ copy resulting file .so into /usr/local/lib64*/ptlib/codecs/video directory (cre
 copy resulting file .so into /usr/local/lib64*/ptlib/codecs/video directory;
 * if you linux distribution built for x86_64 architecture;
 
-8) building audio codecs:
+9) building audio codecs:
 - in each directory: G7231, G722, SILK_B40 run:
 `make`
 
@@ -53,27 +57,34 @@ copy resulting .so files into /usr/local/lib64*/ptlib/codecs/audio directory;
 > Warning! ECG* codecs are only for test. If you want to use it in commercial, you must buy them from imtelephone.com.
 * if you linux distribution built for x86_64 architecture;
 
-9) building openmcu:
+10) building openmcu:
 - make:
 `ldconfig`
 
 - in openmcu directory:
 `make opt`
 
-10) preparing work directory for OpenMCU:
+If building of these components there are any errors, try setting environment variables:
+
+`# export PTLIBDIR=/root/ptlib
+# export OPENH323DIR=/root/h323plus`
+
+or check patches in Makefile: **STDCCFLAGS**
+
+11) preparing work directory for OpenMCU:
 - copy into dedicated folder (manually created, e.g. /openmcu or /opt/openmcu):
 * binary file openmcu (from openmcu/obj_* directory);
 * files *.wav, *.conf, quote.txt, template.html, Russo_One.ttf from "openmcu" directory;
 * directory "tools" from "openmcu" directory.
 
-11) running the daemon:
+12) running the daemon:
 - to run OpenMCU in 'program' mode type:
 `./openmcu -x`
 
 - in daemon mode:
 `./openmcu -d`
 
-12) final settings:
+13) final settings:
 - point web browser to: http://openmcuserver:1420/ where openmcuserver is the name or IP of the server;
 - click "Parameters", check "Force split screen video" and accept;
 - .ini file will be saved to ~/.pwlib_config/.ini by default, you may override it with option -i when you're starting the daemon, e.g:
