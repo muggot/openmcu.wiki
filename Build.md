@@ -10,7 +10,7 @@
 2) patching, extracting codecs:
 - extract folders openmcu_43, H.263-1998.3 and G7231 from p42 into /root folder;
 - extract folders SILK_B40 and H.264_123 from p43 into /root folder;
-- rename "openmcu_43" to "openmcu" in /root directory;
+- rename "openmcu_4x" to "openmcu" in /root directory;
 
 3) building x264: in x264 directory:
 `./configure --enable-shared && make && make install`
@@ -19,7 +19,8 @@
 
 4) building ptlib: in ptlib directory:
 `./configure --enable-shared && make opt && make install`
-
+Note: some time conflikt with ssl and odbc library. Use  
+`./configure --enable-shared --disable-openssl --disable-odbc && make clean && make opt && make install`
 5) building ffmpeg: in ffmpeg directory:
 `./configure --enable-shared && make && make install`
 
