@@ -22,6 +22,8 @@
 Note: some time, conflikt with ssl and odbc library. Use  
 `./configure --enable-shared --disable-openssl --disable-odbc && make clean && make opt && make install`
 
+If  vedeodev.h not found - create symlynk `ln -s /usr/include/linux/videodev2.h /usr/include/linux/videodev.h`
+
 5) building ffmpeg: in ffmpeg directory:
 `./configure --enable-shared && make && make install`
 
