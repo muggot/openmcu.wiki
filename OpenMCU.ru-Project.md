@@ -1,4 +1,4 @@
-### Notes for OpenMCU
+### Notes for OpenMCU-ru
 -----------------
 
 Roger Hardiman, 20 June 2001
@@ -9,7 +9,7 @@ Updated by Andrey Varnavskiy, 2010 - 2012
 ### 1. Introduction
 ---------------
 
-OpenMCU.ru is the fork of original OpenMCU with a lot of new features. OpenMCU is a simple Mutli Conference Unit (Multipoint Control Unit) using the H.323 and SIP protocols. It requires special version of H323plus library modified by Varnavskiy Andrey Ivanovich. It is known to run on Linux and FreeBSD and should run on any platform supported by H323plus.
+OpenMCU-ru is the fork of original OpenMCU with a lot of new features. OpenMCU is a simple Mutli Conference Unit (Multipoint Control Unit) using the H.323 and SIP protocols. It requires special version of H323plus library modified by Varnavskiy Andrey Ivanovich. It is known to run on Linux and FreeBSD and should run on any platform supported by H323plus.
 
 
 ### 2. Features
@@ -37,7 +37,7 @@ The code contains the following features:
 ### 3. Operation
 ------------
 
-OpenMCU works by setting up a listener process, and then waiting for incoming connections.
+OpenMCU-ru works by setting up a listener process, and then waiting for incoming connections.
 
 Whenever an incoming connection is established, it determines which conference is required via the 'rooms' feature and adds the call to that conference.
 
